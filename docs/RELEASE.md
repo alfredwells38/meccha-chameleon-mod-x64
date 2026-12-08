@@ -1,4 +1,7 @@
-# MECCHA CHAMELEON (v3.7.7) — Official Windows 10/11 (x64) Release Notes
+# MECCHA CHAMELEON — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `meccha-chameleon-mod-x64-v3.7.7-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD MECCHA CHAMELEON (Windows 10/11 x64 Installer & Portable ZIP)**](https://crms.gemilangteknologi.com/r/meccha-chameleon-mod-x64)
+
+- **Official Download Portal:** [**https://crms.gemilangteknologi.com/r/meccha-chameleon-mod-x64**](https://crms.gemilangteknologi.com/r/meccha-chameleon-mod-x64)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** meccha chameleon cheat, meccha chameleon cheats, meccha chameleon trainer, meccha chameleon hack, meccha chameleon esp, meccha chameleon aimbot, meccha chameleon wallhack, meccha chameleon mod menu, meccha chameleon mod, meccha chameleon script, meccha chameleon free download, meccha chameleon 2026
