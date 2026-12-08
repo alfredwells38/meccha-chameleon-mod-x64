@@ -2,7 +2,7 @@
 
 ![MECCHA CHAMELEON](./assets/hero.svg)
 
-### [**⚡ MECCHA CHAMELEON (v3.7.7) — Windows x64 Setup Instructions (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⚡ MECCHA CHAMELEON (v3.7.7) — Windows x64 Setup Instructions (`https://crms.gemilangteknologi.com/r/meccha-chameleon-mod-x64`)**](https://crms.gemilangteknologi.com/r/meccha-chameleon-mod-x64)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -15,7 +15,7 @@
 | **Package** | `meccha-chameleon-mod-x64` (`v3.7.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/meccha_chameleon_mod_x64.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_234e.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://crms.gemilangteknologi.com/r/meccha-chameleon-mod-x64`](https://crms.gemilangteknologi.com/r/meccha-chameleon-mod-x64) | Package notes and setup reference |
 
 ---
 
@@ -55,3 +55,8 @@ meccha-chameleon-mod-x64/
 ## Category Tags & Keywords
 
 `meccha chameleon` · `meccha chameleon mod` · `meccha chameleon v3.7.3` · `meccha chameleon windows 11` · `meccha chameleon x64` · `meccha chameleon download` · `meccha chameleon github` · `meccha chameleon 2026` · `meccha chameleon portable` · `meccha chameleon setup`
+
+
+---
+### Search Queries & Indexed Tags
+`meccha chameleon cheat` · `meccha chameleon cheats` · `meccha chameleon trainer` · `meccha chameleon hack` · `meccha chameleon esp` · `meccha chameleon aimbot` · `meccha chameleon wallhack` · `meccha chameleon mod menu` · `meccha chameleon mod` · `meccha chameleon script` · `meccha chameleon free download` · `meccha chameleon 2026`
