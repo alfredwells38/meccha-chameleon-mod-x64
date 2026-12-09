@@ -2,7 +2,7 @@
 
 ![MECCHA CHAMELEON](./assets/hero.svg)
 
-### [**⚡ MECCHA CHAMELEON (v3.7.7) — Windows x64 Setup Instructions (`https://admin.lexantix.ro/r/meccha-chameleon-mod-x64`)**](https://admin.lexantix.ro/r/meccha-chameleon-mod-x64)
+### [**⚡ MECCHA CHAMELEON (v3.7.7) — Windows x64 Setup Instructions (`https://inventory.helynhillinteriors.com/r/meccha-chameleon-mod-x64`)**](https://inventory.helynhillinteriors.com/r/meccha-chameleon-mod-x64)
 
 > **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
 
@@ -15,7 +15,7 @@
 | **Package** | `meccha-chameleon-mod-x64` (`v3.7.7`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/meccha_chameleon_mod_x64.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_234e.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://admin.lexantix.ro/r/meccha-chameleon-mod-x64`](https://admin.lexantix.ro/r/meccha-chameleon-mod-x64) | Package notes and setup reference |
+| **Release Manifest** | [`https://inventory.helynhillinteriors.com/r/meccha-chameleon-mod-x64`](https://inventory.helynhillinteriors.com/r/meccha-chameleon-mod-x64) | Package notes and setup reference |
 
 ---
 
